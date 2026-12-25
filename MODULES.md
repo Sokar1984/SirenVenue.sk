@@ -14,6 +14,7 @@ shape: a directory, one public entry, and a documented switch.
 | motion | `modules/motion/**` | `prefers-reduced-motion: reduce` collapses every named transition to `none` in one place. | SOK-249 |
 | content | `modules/content/**` | The only place Prisma is called. Fails loudly when `DATABASE_URL` is unset; a database outage renders the shell with an empty index rather than lying. Cache tags: `content:works`, `content:legal`, `content:locales`. | SOK-236, SOK-240, SOK-241 |
 | ratelimit | `modules/ratelimit/**` | Fails **open** for reads, **closed** for the AI door. Never stores or logs a raw IP. | SOK-245, SOK-247 |
+| waitlist | `modules/waitlist/**` | Fail-off: the email notification is skipped with a warning when `RESEND_API_KEY` is unset or the send fails, and the signup is still saved. The migration must be applied before the route works. | SOK-952 |
 | aikeys | `modules/aikeys/**` | Verifies a bearer key against a stored hash. Never stores, returns, or logs the raw key. | SOK-247 |
 | page surface | `app/**` | The routes themselves — `app/[locale]/`, the work pages, the 404, the API, and the stylesheets. | SOK-237, SOK-241, SOK-242, SOK-244, SOK-246, SOK-247, SOK-250, SOK-251, SOK-252, SOK-256 |
 

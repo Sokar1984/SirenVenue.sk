@@ -112,3 +112,13 @@ model AdminSession {
 
   @@index([expiresAt])
 }
+
+model WaitlistEntry {
+  id          String   @id @default(cuid())
+  email       String
+  currentTool String
+  headache    String?
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}

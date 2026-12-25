@@ -837,3 +837,338 @@ main {
   }
 }
 
+
+/* ---- admin waitlist ---- */
+
+.admin-waitlist {
+  display: grid;
+  gap: 1rem;
+}
+
+.admin-waitlist-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.admin-waitlist-title {
+  margin: 0;
+  font-family: var(--font-serif), var(--font-serif-fallback);
+  font-weight: 400;
+  font-size: var(--fs-note);
+  line-height: 1.2;
+}
+
+.admin-waitlist-logout {
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--fs-note);
+  cursor: pointer;
+  transition: color var(--motion-fast), border-color var(--motion-fast);
+}
+
+.admin-waitlist-logout:hover {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.admin-waitlist-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin-waitlist-item {
+  display: grid;
+  gap: 0.2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-waitlist-email {
+  margin: 0;
+  font-size: var(--fs-note);
+  color: var(--fg);
+  overflow-wrap: anywhere;
+}
+
+.admin-waitlist-meta {
+  margin: 0;
+  font-size: var(--fs-label);
+  color: var(--muted);
+}
+
+.admin-waitlist-note {
+  margin: 0;
+  font-size: var(--fs-note);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.admin-waitlist-date {
+  margin: 0;
+  font-size: var(--fs-label);
+  color: var(--dim);
+}
+
+/* ---- sklad-pro (/sklad-pro) ----
+   English early-access page outside [locale]. Same tokens, quiet and dark. */
+
+.sp-root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans, var(--font-fallback));
+  font-size: var(--fs-text);
+  line-height: 1.5;
+}
+
+.sp-shell {
+  flex: 1;
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: var(--pad) var(--pad) clamp(1.5rem, 4vw, 3rem);
+  display: grid;
+  gap: var(--section-gap);
+  align-content: start;
+}
+
+.sp-top {
+  font-size: var(--fs-small);
+}
+
+.sp-back {
+  color: var(--dim);
+  transition: color var(--motion-fast);
+}
+
+.sp-back:hover {
+  color: var(--fg);
+}
+
+.sp-hero {
+  display: grid;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-content: start;
+  max-width: 46rem;
+}
+
+.sp-eyebrow {
+  margin: 0;
+  font-size: var(--fs-small);
+  letter-spacing: 0.14em;
+  color: var(--dim);
+}
+
+.sp-title {
+  margin: 0;
+  font-family: var(--font-serif), var(--font-serif-fallback);
+  font-weight: 400;
+  font-size: var(--fs-lead);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.sp-sub {
+  margin: 0;
+  max-width: 62ch;
+  font-size: var(--fs-text);
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.sp-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--fg);
+  border-radius: 4px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: var(--fs-text);
+  font-weight: 500;
+  transition: background-color var(--motion-fast), color var(--motion-fast);
+}
+
+.sp-cta:hover {
+  background: transparent;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.sp-trust {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--dim);
+}
+
+.sp-section {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.sp-section-title {
+  margin: 0;
+  font-family: var(--font-serif), var(--font-serif-fallback);
+  font-weight: 400;
+  font-size: var(--fs-entry);
+  line-height: 1.05;
+}
+
+.sp-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.sp-card {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.sp-card-title {
+  margin: 0;
+  font-size: var(--fs-text);
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--fg);
+}
+
+.sp-card-body {
+  margin: 0;
+  font-size: var(--fs-text);
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.sp-form-section {
+  width: 100%;
+  max-width: 36rem;
+  scroll-margin-top: 2rem;
+}
+
+.sp-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.sp-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.sp-label {
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+
+.sp-input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-text);
+}
+
+.sp-input::placeholder {
+  color: var(--dim);
+  opacity: 1;
+}
+
+.sp-input:focus-visible {
+  border-color: var(--dim);
+}
+
+.sp-select {
+  padding-right: 0.75rem;
+}
+
+.sp-button {
+  justify-self: start;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--fg);
+  border-radius: 4px;
+  background: var(--fg);
+  color: var(--bg);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--motion-fast), color var(--motion-fast);
+}
+
+.sp-button:hover {
+  background: transparent;
+  color: var(--fg);
+}
+
+.sp-button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.sp-error {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--fg);
+}
+
+.sp-confirm {
+  margin: 0;
+  max-width: 46ch;
+  font-size: var(--fs-text);
+  line-height: 1.6;
+  color: var(--fg);
+}
+
+.sp-foot {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 3vw, 2.25rem) var(--pad) clamp(1.25rem, 3vw, 2rem);
+  font-size: var(--fs-small);
+  color: var(--dim);
+}
+
+.sp-foot a {
+  color: var(--muted);
+  transition: color var(--motion-fast);
+}
+
+.sp-foot a:hover {
+  color: var(--fg);
+}
+
+@media (min-width: 760px) {
+  .sp-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
