@@ -5,7 +5,7 @@ import { useState } from "react";
 type State = "idle" | "busy" | "ok" | "error";
 
 /** Posts to the existing /api/v1/admin/login. Nothing else. */
-export function LoginForm() {
+export function LoginForm({ onSuccess }: { onSuccess?: () => void } = {}) {
   const [state, setState] = useState<State>("idle");
   const [error, setError] = useState<string | null>(null);
 
@@ -22,6 +22,7 @@ export function LoginForm() {
       });
       if (response.ok) {
         setState("ok");
+        onSuccess?.();
         return;
       }
       const body = (await response.json().catch(() => null)) as

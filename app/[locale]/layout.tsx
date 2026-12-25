@@ -105,6 +105,7 @@ export function Chrome({ locale, path, home = false, children }: ChromeProps) {
               </Link>
             ) : null,
           )}
+          <Link href="/sklad-pro">Sklad-pro</Link>
         </nav>
         <LangLinks locale={locale} path={path} label={navLanguage ?? undefined} />
         <div className="strip">

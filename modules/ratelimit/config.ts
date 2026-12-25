@@ -35,6 +35,7 @@ export const ROUTE_LIMITS = {
   "ai.stream": AI_DOOR_PER_WINDOW,
   "admin.login": AI_DOOR_PER_WINDOW,
   "admin.copy": DEFAULT_PER_WINDOW,
+  "waitlist": 5,
 } as const;
 
 /** Resolve the limit for a route, falling back to the default. */
